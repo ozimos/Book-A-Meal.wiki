@@ -1,11 +1,13 @@
 ## Branch Naming
 Branch names should follow this format:
 
-`<story type>/<story id>/<3-4 word story description>`
+`<story type>/<story id>/<3-4 word story description>` or
+`<story type>-<story id>-<3-4 word story description>`
 
 Example
 
-`feature/156831141/menu-setup`
+`feature/156831141/menu-setup` or 
+`feature-156831141-menu-setup`
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters. Story types include:
 
